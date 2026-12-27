@@ -14,3 +14,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Revision 2026-12-27: re-ran locally, output verified.
